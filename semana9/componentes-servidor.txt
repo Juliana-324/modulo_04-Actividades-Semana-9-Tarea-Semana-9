@@ -1,0 +1,9 @@
+Sistema operativo: Es el software base (como Linux en Codespaces o Windows en tu PC) que administra el hardware del equipo. Se encarga de gestionar la memoria, el procesador y los archivos, permitiendo que otros programas puedan ejecutarse.
+
+Node.js: Es un entorno de ejecución que permite usar el lenguaje JavaScript fuera del navegador web. Su función es traducir y ejecutar el código de programación directamente en el sistema operativo del servidor.
+
+Aplicación server.js: Es el archivo de código fuente principal que tú escribes. Contiene las instrucciones, rutas y la lógica específica de tu aplicación web para recibir las solicitudes de los usuarios y enviarles una respuesta.
+
+Puerto: Es un punto de conexión lógico (como una ventanilla numerada) en el servidor. Sirve para canalizar el tráfico de red, asegurando que las solicitudes que vienen de internet lleguen exactamente a la aplicación que las está esperando.
+
+Logs: Son archivos de texto que registran cronológicamente la actividad, eventos y errores del sistema. Funcionan como una bitácora para que puedas revisar qué pasó exactamente y diagnosticar fallas cuando algo no funcione bien.
